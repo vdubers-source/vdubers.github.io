@@ -1,0 +1,13 @@
+Privacy Policy for Social Dashboard Local
+
+Social Dashboard Local is a private/local analytics dashboard used by the app owner to view and track their own social media performance.
+
+The app may request permission to access TikTok profile and video information through TikTok’s official API. This may include public profile information, video information, and available video performance metrics.
+
+The app stores retrieved data locally on the user’s own computer. The app does not sell, share, or transfer TikTok data to third parties.
+
+The app does not post to TikTok, modify TikTok content, or access TikTok accounts without user authorization.
+
+Users can revoke access at any time through their TikTok account settings.
+
+Contact: [your email]

@@ -1,0 +1,13 @@
+Terms of Service for Social Dashboard Local
+
+Social Dashboard Local is a private/local tool for viewing and tracking social media performance data from accounts authorized by the user.
+
+The app is provided for personal use only. It does not guarantee that analytics data will always be complete, accurate, or available, as platform APIs and permissions may change.
+
+Users are responsible for complying with TikTok’s Terms of Service and any other platform rules.
+
+The app does not post, edit, delete, or manage TikTok content. It only requests read-only access where available.
+
+By using the app, you agree to use it only with accounts you own or are authorized to access.
+
+Contact: [your email]
